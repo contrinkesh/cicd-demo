@@ -17,6 +17,6 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-     - name: Build Application
-      run: mvn clean package
-      working-directory: sample-ui
+      - name: Build Application
+        run: mvn clean package
+        working-directory: sample-ui
