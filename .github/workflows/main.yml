@@ -19,4 +19,4 @@ jobs:
 
      - name: Build Application
       run: mvn clean package
-      working-directory: login-app
+      working-directory: sample-ui
